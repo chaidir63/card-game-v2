@@ -1,0 +1,12 @@
+{
+  "viewport": { "width": 1280, "height": 720 },
+  "format": "jpeg",
+  "quality": 86,
+  "maxBytes": 262144,
+  "shots": [
+    { "file": "1-table.jpg", "query": "?shot=table" },
+    { "file": "2-title.jpg", "query": "?shot=title" },
+    { "file": "3-win.jpg", "query": "?shot=win" },
+    { "file": "4-loss.jpg", "query": "?shot=loss" }
+  ]
+}

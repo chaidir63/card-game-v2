@@ -1,0 +1,39 @@
+{
+  "success": true,
+  "scope": "Rules and source only; Chromium verification separate",
+  "checks": [
+    "48 unique cards, four balanced suits, 24-card deck, hand of five, reproducible seed",
+    "Same-suit multipliers, three/four-suit parade, and Kite seal bypass",
+    "Lantern cancels Drain; uncountered Drain, Seal and Strike resolve exactly",
+    "Illegal energy/full-lane moves preserve state; hints avoid full lanes",
+    "Tea restores two spirit; Tailwind draws one card",
+    "Three full twelve-stop wins, eleven upgrades each, and a real loss",
+    "All scripts parse, all 48 card faces and five screens render, every HTML reference is local"
+  ],
+  "outcomes": [
+    {
+      "seed": 1,
+      "screen": "win",
+      "stop": 12,
+      "life": 40,
+      "turns": 37,
+      "upgrades": 11
+    },
+    {
+      "seed": 42,
+      "screen": "win",
+      "stop": 12,
+      "life": 12,
+      "turns": 40,
+      "upgrades": 11
+    },
+    {
+      "seed": 241218,
+      "screen": "win",
+      "stop": 12,
+      "life": 27,
+      "turns": 44,
+      "upgrades": 11
+    }
+  ]
+}

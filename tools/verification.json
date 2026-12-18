@@ -1,0 +1,69 @@
+{
+  "screenshots": [
+    {
+      "file": "1-table.jpg",
+      "bytes": 199327,
+      "quality": 88
+    },
+    {
+      "file": "2-title.jpg",
+      "bytes": 138329,
+      "quality": 88
+    },
+    {
+      "file": "3-win.jpg",
+      "bytes": 105400,
+      "quality": 88
+    },
+    {
+      "file": "4-loss.jpg",
+      "bytes": 102035,
+      "quality": 88
+    }
+  ],
+  "checks": [
+    "Play opens table with both hands",
+    "Card play spends energy, adds lane card",
+    "End turn resolves intents, draws to five",
+    "Hint marks legal card",
+    "Wrong move shows correction",
+    "Keyboard card/lane/end turn work",
+    "Help opens mouse, closes H",
+    "Seeded RNG, 48 pool/24 deck, campaign win + real loss"
+  ],
+  "consoleErrors": [],
+  "externalRequests": [],
+  "campaignSimulation": {
+    "sameSeed": true,
+    "pool": 48,
+    "starter": 24,
+    "outcomes": [
+      {
+        "seed": 1,
+        "screen": "win",
+        "stop": 12,
+        "life": 40,
+        "deck": 24,
+        "turns": 37
+      },
+      {
+        "seed": 42,
+        "screen": "win",
+        "stop": 12,
+        "life": 12,
+        "deck": 24,
+        "turns": 40
+      },
+      {
+        "seed": 241218,
+        "screen": "win",
+        "stop": 12,
+        "life": 27,
+        "deck": 24,
+        "turns": 44
+      }
+    ],
+    "loss": "loss"
+  },
+  "success": true
+}
